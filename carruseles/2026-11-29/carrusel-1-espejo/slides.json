@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE ESA SENSACION",
+      "text": "Si eres **podologa** y abres la agenda de manana y la ves con espacios vacios"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Revisas el celular por si llego algo.",
+        "**Nada. Y ya es tarde para que llegue.**"
+      ],
+      "sub": "Y no sabes si fue una semana rara o si asi va a seguir."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es que te falten horas para atender.",
+        "**Es que te faltan pacientes que te encuentren.**"
+      ],
+      "sub": "Esperar a que suene el telefono no es una estrategia, es esperanza."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No se trata de abrir mas horario, **se trata de que te encuentren cuando abres ese horario**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres dejar de abrir la agenda con esa duda, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

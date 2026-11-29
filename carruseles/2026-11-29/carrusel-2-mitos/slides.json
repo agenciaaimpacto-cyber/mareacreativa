@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE POR QUE LO PIENSAS",
+      "text": "Si organizas **eventos o matrimonios** y crees que primero necesitas una imagen perfecta antes de anunciarte"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Tiene sentido querer verte profesional.",
+        "**Nadie quiere mostrar algo a medio armar.**"
+      ],
+      "sub": "Pero logo nuevo, web nueva y fotos nuevas pueden tomar meses."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Mientras tanto siguen pasando fechas",
+        "**que podrian estar en tu agenda.**"
+      ],
+      "sub": "Muchos negocios consiguen clientes con lo que ya tienen, mientras ordenan lo demas en paralelo."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No se trata de esperar a estar perfecto, **se trata de empezar a mostrarte mientras te ordenas**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres saber por donde empezar con lo que ya tienes, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

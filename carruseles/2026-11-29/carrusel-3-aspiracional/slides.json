@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA META, NO EL METODO",
+      "text": "Si eres **nutricionista independiente**, esto no es sobre llenar la consulta de pacientes nuevos cada semana"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Es sobre tener los pacientes justos",
+        "**para vivir bien de tu consulta.**"
+      ],
+      "sub": "Sin depender de que el boca a boca tenga un buen o mal mes."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No necesitas cientos de pacientes nuevos.",
+        "**Necesitas los suficientes para tu propia meta.**"
+      ],
+      "sub": "Esa cifra la define tu consulta, no una formula general de marketing."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No se trata de crecer sin limite, **se trata de llegar a lo que tu consulta necesita**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres poner un numero a esa meta, **hablemos de tu consulta.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}
