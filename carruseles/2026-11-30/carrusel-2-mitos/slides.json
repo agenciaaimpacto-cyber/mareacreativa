@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE POR QUE LO PIENSAS",
+      "text": "Si fabricas o instalas **portones** y crees que la publicidad es solo para empresas grandes con mucho presupuesto"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Tiene sentido pensarlo asi.",
+        "**Si la publicidad que has visto es siempre de marcas grandes.**"
+      ],
+      "sub": "Pero el punto de partida no es un presupuesto minimo, es cuantas cotizaciones necesitas al mes."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No necesitas llegarle a toda la region.",
+        "**Necesitas llegarle a la gente que esta buscando portones justo ahora.**"
+      ],
+      "sub": "Eso cambia completamente cuanto hace falta invertir."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No se trata de competir con un presupuesto grande, **se trata de llegarle a quien ya te esta buscando**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres saber cuanto necesitarias invertir tu, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

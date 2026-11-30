@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE ESA SENSACION",
+      "text": "Si trabajas en **refrigeracion** y el mes partio lleno de servicios pero de la nada se enfrio sin ninguna razon clara"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Revisas si hiciste algo distinto.",
+        "**No fue nada que hicieras, fue que dejaste de aparecer.**"
+      ],
+      "sub": "Las semanas buenas te hacen pensar que ya esta resuelto, hasta que llega una semana vacia."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es falta de experiencia ni de buenos trabajos.",
+        "**Es que nadie nuevo te esta encontrando esa semana.**"
+      ],
+      "sub": "Depender solo del boca a boca significa no poder predecir si el proximo mes va a ser bueno o malo."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No se trata de trabajar mas rapido, **se trata de que te encuentren todas las semanas, no solo algunas**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres que el proximo mes no dependa de la suerte, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}
