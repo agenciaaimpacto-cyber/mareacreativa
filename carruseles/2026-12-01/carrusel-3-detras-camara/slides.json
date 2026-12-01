@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "COMO TRABAJAMOS",
+      "text": "Si eres **gasfiter** y alguna vez apretaste el boton de \"promocionar\" en una publicacion, esto es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Promocionar una publicacion no es una campana.",
+        "**Es mostrarle lo mismo a cualquiera que pase por ahi.**"
+      ],
+      "sub": "Sin saber si esa persona necesita un gasfiter hoy, el proximo mes o nunca."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Una campana real parte distinto.",
+        "**Define a quien le hablamos, en que momento y con que mensaje.**"
+      ],
+      "sub": "Y despues se revisa y se ajusta, no se deja corriendo sola."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No armamos un aviso bonito, **armamos una estrategia detras del aviso**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres que pensemos tu proxima campana asi, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

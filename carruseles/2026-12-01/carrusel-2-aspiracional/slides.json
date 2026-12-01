@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA META, NO EL METODO",
+      "text": "Si eres **agente de seguros**, esto no es sobre tener mil clientes nuevos cada mes"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Es sobre tener los suficientes",
+        "**para no depender de que te recomienden justo cuando lo necesitas.**"
+      ],
+      "sub": "No necesitas llenar una cartera gigante. Necesitas la cantidad justa que te permita vivir tranquilo de tu cartera."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Y cuando ya no dependes de la suerte del mes,",
+        "**puedes elegir con quien trabajar, no aceptar a cualquiera.**"
+      ],
+      "sub": "Esa es la diferencia entre sobrevivir el mes y poder decir que no cuando corresponde."
+    },
+    {
+      "type": "proof",
+      "tag": "CONVERTIMOS TU INVERSION EN OPORTUNIDADES",
+      "text": "No necesitas ser una **gran compañia** para tener una cartera que crece de forma pareja",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres esa estabilidad en tu cartera",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}
