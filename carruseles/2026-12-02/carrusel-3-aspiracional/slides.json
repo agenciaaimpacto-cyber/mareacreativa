@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA META, NO EL METODO",
+      "text": "Si fabricas o instalas **portones**, no necesitas cientos de clientes"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Necesitas cotizaciones suficientes",
+        "**para no quedarte sin pega ningun mes.**"
+      ],
+      "sub": "Esa es la meta real, no un numero generico de seguidores."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Cuando sabes cuantas cotizaciones necesitas,",
+        "**puedes armar una campana para llegar justo ahi.**"
+      ],
+      "sub": "Sin desperdiciar plata en gente que nunca te iba a comprar."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No todos los negocios necesitan **cientos de clientes, necesitan los suficientes** para su meta",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Hablemos de **cuanto trabajo necesitas tener asegurado.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Conversemos primero sobre tu negocio."
+    }
+  ]
+}

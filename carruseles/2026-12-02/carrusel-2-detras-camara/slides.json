@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "COMO TRABAJAMOS",
+      "text": "Si tienes una **consulta veterinaria**, asi pensamos una campana antes de gastar un peso"
+    },
+    {
+      "type": "stat",
+      "number": "4",
+      "unit": "preguntas",
+      "text": "son las que respondemos **antes de crear cualquier campana**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Que servicios quieres dar a conocer,",
+        "**cuantos pacientes nuevos necesitas al mes.**"
+      ],
+      "sub": "Cuanto puedes invertir y que tendria que pasar para que valga la pena."
+    },
+    {
+      "type": "proof",
+      "tag": "LA DIFERENCIA",
+      "text": "No es lo mismo **promocionar una publicacion** que una campana con objetivo, segmentacion y seguimiento",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Conversemos sobre **tu consulta.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos entendiendo tu negocio, no vendiendote nada."
+    }
+  ]
+}
