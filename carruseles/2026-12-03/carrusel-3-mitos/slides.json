@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE LA DUDA",
+      "text": "Si eres **nutricionista** y te preocupa que la publicidad te traiga consultas de gente que no va a seguir el tratamiento"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Es una preocupacion valida.",
+        "**Pero el problema no es hacer publicidad.**"
+      ],
+      "sub": "Es hacerla sin pensar a quien le hablas."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Una campana sin segmentacion",
+        "**le llega a cualquiera, califique o no.**"
+      ],
+      "sub": "Con estrategia, el mensaje llega a quien de verdad busca lo que ofreces."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "Definimos **a quien le hablas y con que mensaje** antes de invertir un peso",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres consultas de pacientes que **si estan listos**, hablemos.",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Conversemos primero sobre tu negocio."
+    }
+  ]
+}

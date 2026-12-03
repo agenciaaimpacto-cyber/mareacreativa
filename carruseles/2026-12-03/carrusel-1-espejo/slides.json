@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE",
+      "text": "Si eres **podologa** y revisas la agenda de manana y la ves vacia, esto es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El mes habia empezado bien.",
+        "**Y de la nada, se enfrio.**"
+      ],
+      "sub": "Sin una razon clara, sin que cambiara nada en tu trabajo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es que hagas mal tu pega.",
+        "**Es que la gente que te necesita no te esta encontrando.**"
+      ],
+      "sub": "Trabajar mas horas no resuelve eso."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "Partimos por entender **cuantos pacientes necesitas**, no por venderte paquetes genericos",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Lista para dejar de depender de la suerte del mes?",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA META, NO EL METODO",
+      "text": "No necesitas **cientos de alumnos** para vivir bien de ser entrenador personal"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Necesitas los cupos justos",
+        "**para llenar tu semana de entrenamientos.**"
+      ],
+      "sub": "Ni uno mas, ni uno menos de lo que tu agenda puede sostener."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Y ojala poder elegir con quien trabajar,",
+        "**en vez de aceptar a cualquiera por necesidad.**"
+      ],
+      "sub": "Eso tambien es un objetivo valido."
+    },
+    {
+      "type": "proof",
+      "tag": "COMO LO VEMOS",
+      "text": "Antes de crear una campana preguntamos **cuantos clientes necesitas y cuanto puedes invertir**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Conversemos sobre **la meta que tiene sentido para ti.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos por tu negocio, no por un paquete generico."
+    }
+  ]
+}
