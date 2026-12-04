@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DETRAS DE CAMARA",
+      "text": "Si eres **agente de seguros** y lo unico que has probado es apretar el boton de promocionar, esto es distinto"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Promocionar una publicacion",
+        "**no es lo mismo que una campana real.**"
+      ],
+      "sub": "Uno le muestra tu post a mas gente al azar. El otro tiene objetivo y seguimiento."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Una campana real decide",
+        "**a quien le hablas, en que momento y con que mensaje.**"
+      ],
+      "sub": "No es magia, es trabajo de estrategia antes de gastar un peso."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI TRABAJAMOS",
+      "text": "Primero definimos **a quien le quieres llegar**, despues armamos la campana para eso",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres ver la diferencia en tu propio negocio?",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Conversemos primero sobre que necesitas."
+    }
+  ]
+}

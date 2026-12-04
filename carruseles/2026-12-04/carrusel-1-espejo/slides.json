@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE",
+      "text": "Si tienes tu **taller mecanico** y sientes que trabajar mas horas no esta resolviendo nada, esto es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Llegas mas temprano.",
+        "**Te quedas hasta mas tarde.**"
+      ],
+      "sub": "Y el mes sigue igual de flojo que el anterior."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es que hagas mal tu pega.",
+        "**Es que la gente que necesita un mecanico de confianza no te esta encontrando.**"
+      ],
+      "sub": "Eso no se arregla con mas horas de trabajo."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "Partimos por entender **cuantos autos necesitas al mes**, no por venderte un paquete generico",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Listo para que te encuentren los clientes que ya necesitas?",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

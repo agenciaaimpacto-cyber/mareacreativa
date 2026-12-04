@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA META, NO EL METODO",
+      "text": "Si eres **profesor particular**, no necesitas mil alumnos para vivir bien de esto"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Necesitas los alumnos justos",
+        "**para llenar tu semana sin estres.**"
+      ],
+      "sub": "Y poder planear el mes sin depender de que alguien te recomiende."
+    },
+    {
+      "type": "stat",
+      "number": "4",
+      "unit": "preguntas",
+      "text": "para saber **cuantos alumnos necesitas**, no cuantos te gustaria tener"
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No vendes clases al azar, vendes **tu tiempo y tu conocimiento** — por eso partimos por tu numero real",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Lista para dejar de depender de la suerte del boca a boca?",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}
