@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "COMO TRABAJAMOS",
+      "text": "Si fabricas o instalas **portones**, asi es la diferencia entre promocionar y hacer una campana real"
+    },
+    {
+      "type": "stat",
+      "number": "4",
+      "unit": "preguntas",
+      "text": "son las que respondemos **antes de gastar un peso en publicidad**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Que portones vendes,",
+        "**cuantas cotizaciones necesitas al mes.**"
+      ],
+      "sub": "Cuanto puedes invertir y que tendria que pasar para que valga la pena."
+    },
+    {
+      "type": "proof",
+      "tag": "LA DIFERENCIA",
+      "text": "No es lo mismo **apretar promocionar** que una campana con objetivo, segmentacion y seguimiento",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Conversemos sobre **tu taller.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos entendiendo tu negocio, no vendiendote nada."
+    }
+  ]
+}

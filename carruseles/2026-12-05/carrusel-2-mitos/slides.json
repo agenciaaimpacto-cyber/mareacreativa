@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE LA FRUSTRACION",
+      "text": "Si trabajas en **refrigeracion** y te preocupa que hacer publicidad te llene de mensajes de gente que solo pregunta precio"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Es valido no querer perder tiempo",
+        "**respondiendo a quien nunca va a contratar.**"
+      ],
+      "sub": "Pero eso pasa cuando el anuncio le habla a cualquiera, sin filtro."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Una campana bien segmentada",
+        "**no le habla a todo el mundo.**"
+      ],
+      "sub": "Le habla a quien de verdad tiene el problema que tu resuelves."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "Antes de publicar nada, definimos **a quien le hablas y con que mensaje**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres que te escriban los clientes correctos, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

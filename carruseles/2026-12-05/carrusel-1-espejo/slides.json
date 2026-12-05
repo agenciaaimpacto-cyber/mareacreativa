@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE",
+      "text": "Si tienes tu **peluqueria o barberia** y sientes que la competencia se ve mas movida en redes, esto es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Ves sus historias llenas de clientes,",
+        "**y la tuya con la agenda a medias.**"
+      ],
+      "sub": "Pero verse movido en redes no es lo mismo que estar realmente lleno de clientes."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Lo que se ve en una historia",
+        "**no dice cuantos clientes nuevos entran al mes.**"
+      ],
+      "sub": "Ahi esta la diferencia entre parecer ocupado y tener agenda asegurada."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No competimos por likes, **partimos por cuantos clientes nuevos necesitas al mes**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Listo para dejar de compararte y empezar a llenar tu agenda?",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}
