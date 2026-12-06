@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "COMO TRABAJAMOS",
+      "text": "Si tienes tu **tienda de ropa de barrio**, asi pensamos una campana antes de publicar algo"
+    },
+    {
+      "type": "stat",
+      "number": "4",
+      "unit": "preguntas",
+      "text": "son las que respondemos **antes de gastar un peso en publicidad**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Que vendes, cuantas clientas necesitas,",
+        "**cuanto puedes invertir.**"
+      ],
+      "sub": "Y que tendria que pasar para que la publicidad valga la pena para ti."
+    },
+    {
+      "type": "proof",
+      "tag": "LA DIFERENCIA",
+      "text": "No es lo mismo **apretar promocionar** que una campana con objetivo, segmentacion y seguimiento",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Conversemos sobre **tu tienda.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos entendiendo tu negocio, no vendiendote nada."
+    }
+  ]
+}

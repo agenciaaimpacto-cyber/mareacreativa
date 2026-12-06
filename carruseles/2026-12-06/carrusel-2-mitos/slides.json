@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE LA FRUSTRACION",
+      "text": "Si eres **nutricionista** y crees que primero necesitas una imagen nueva antes de hacer publicidad, esto te interesa"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Tiene sentido querer verte profesional",
+        "**antes de mostrarte a mas gente.**"
+      ],
+      "sub": "Pero esperar a tener todo perfecto puede dejarte meses sin llegar a nadie nuevo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Muchos negocios generan resultados",
+        "**con lo que ya tienen hoy.**"
+      ],
+      "sub": "La imagen se va ordenando en paralelo, no es un requisito para partir."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "Partimos por **cuantas consultas necesitas**, no por si tu logo esta perfecto",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres partir con lo que ya tienes, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}
