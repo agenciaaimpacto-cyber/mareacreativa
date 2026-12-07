@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE",
+      "text": "Si eres **tecnico en refrigeracion** y sientes que trabajar mas horas no esta resolviendo nada, esto es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es que te falte esfuerzo,",
+        "**es que no te estan encontrando.**"
+      ],
+      "sub": "Puedes ser bueno arreglando equipos y seguir con pocas llamadas si nadie nuevo sabe que existes."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Mas horas reparando equipos",
+        "**no arreglan un problema de visibilidad.**"
+      ],
+      "sub": "Ese es un problema distinto, y se resuelve distinto."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "Primero entendemos tu negocio, **despues armamos la campana**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres que te encuentren los clientes que necesitas, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

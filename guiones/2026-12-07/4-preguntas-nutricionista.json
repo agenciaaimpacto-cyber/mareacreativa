@@ -1,0 +1,14 @@
+{
+  "formato": "camara",
+  "pilar": "detras_camara",
+  "titulo": "Las 4 preguntas - nutricionista",
+  "hook": "Si eres nutricionista, antes de crear cualquier campana para ti te hacemos 4 preguntas.",
+  "desarrollo": [
+    "Que servicios quieres dar a conocer, no todo lo que haces a la vez.",
+    "Cuantas consultas nuevas necesitas al mes, no cuantas te gustaria tener.",
+    "Cuanto puedes invertir, sin que te complique el mes.",
+    "Y que tendria que pasar para que la publicidad valga la pena para ti."
+  ],
+  "cta": "Si quieres que pensemos tu campana asi, escribenos. Partimos conversando sobre tu consulta.",
+  "notas_produccion": "Hablado a camara en la consulta o frente a un escritorio, tono cercano, como explicandole el proceso a un colega."
+}

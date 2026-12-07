@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE LA DUDA",
+      "text": "Si fabricas o instalas **portones** y crees que primero necesitas una imagen profesional antes de hacer publicidad"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Es normal querer verte bien.",
+        "**Pero no necesitas tenerlo todo perfecto para empezar.**"
+      ],
+      "sub": "Muchos negocios generan resultados con lo que ya tienen, mientras se ordena el resto en paralelo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Esperar a que todo este listo",
+        "**puede significar meses sin cotizaciones nuevas.**"
+      ],
+      "sub": "La publicidad y la imagen se pueden mejorar al mismo tiempo."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "Partimos con **lo que ya tienes** y vamos mejorando sobre la marcha",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres cotizaciones nuevas **sin esperar a tener todo perfecto**, hablemos.",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Conversemos primero sobre tu negocio."
+    }
+  ]
+}
