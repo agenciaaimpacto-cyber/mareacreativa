@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA META, NO EL METODO",
+      "text": "Si tienes **peluqueria o barberia** propia, esto no es sobre llenar la agenda con desconocidos"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Es sobre llegar a fin de mes",
+        "**sin la ansiedad de si va a alcanzar.**"
+      ],
+      "sub": "No necesitas un local lleno de lunes a domingo. Necesitas los clientes justos para que las cuentas cierren tranquilas."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Y cuando ya tienes una agenda que se llena sola,",
+        "**puedes elegir a quien le haces espacio, no aceptar cualquier hora por necesidad.**"
+      ],
+      "sub": "Esa es la diferencia entre sobrevivir el mes y trabajar tranquilo."
+    },
+    {
+      "type": "proof",
+      "tag": "TU NEGOCIO EN BUENAS MANOS",
+      "text": "No necesitas ser una **cadena de salones** para tener agenda llena todo el mes",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres esa agenda justa para vivir tranquilo",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

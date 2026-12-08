@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ESTO TE VA A SONAR FAMILIAR",
+      "text": "Si tienes un **taller mecanico** y vives esperando que alguien te recomiende, sabes de lo que hablamos"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Una semana entran puros autos",
+        "**y a la siguiente el taller queda medio vacio.**"
+      ],
+      "sub": "No es que trabajes peor. Es que no tienes forma de saber si el proximo mes va a ser bueno o malo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Vivir del boca a boca funciona,",
+        "**hasta que deja de funcionar y no sabes por que.**"
+      ],
+      "sub": "Y ahi es cuando la ansiedad de fin de mes aparece, aunque seas bueno en tu pega."
+    },
+    {
+      "type": "proof",
+      "tag": "CONVERTIMOS TU INVERSION EN OPORTUNIDADES",
+      "text": "No se trata de reemplazar las recomendaciones, **se trata de no depender solo de ellas**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres dejar de cruzar los dedos cada mes",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

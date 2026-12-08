@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "COMO TRABAJAMOS",
+      "text": "Si eres **profesor particular**, seguro ya probaste apretar el boton de promocionar"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Eso le muestra tu publicacion",
+        "**a cualquiera que pase cerca, califique o no.**"
+      ],
+      "sub": "Una campana real es otra cosa: define a quien le hablas, en que momento y con que mensaje."
+    },
+    {
+      "type": "stat",
+      "number": "4",
+      "unit": "preguntas",
+      "text": "son las que respondemos **antes de crear cualquier campana** para ti"
+    },
+    {
+      "type": "proof",
+      "tag": "ESTRATEGIA ORIENTADA A RESULTADOS",
+      "text": "Que vendes, cuantos alumnos necesitas, cuanto puedes invertir **y que tendria que pasar** para que valga la pena",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres armar una campana de verdad, no un boton",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}
