@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE LA DUDA",
+      "text": "Si eres **agente de seguros** y crees que primero necesitas una web y una imagen nueva antes de hacer publicidad, esto te interesa"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Tiene sentido querer verte mas profesional",
+        "**antes de salir a buscar clientes nuevos.**"
+      ],
+      "sub": "Pero esperar a tener todo perfecto puede dejarte meses sin una sola cotizacion nueva."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Muchos agentes generan clientes",
+        "**con lo que ya tienen hoy.**"
+      ],
+      "sub": "La imagen se va ordenando en paralelo, no es un requisito para partir."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "Partimos por **cuantos clientes necesitas**, no por si tu pagina esta perfecta",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres partir con lo que ya tienes, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

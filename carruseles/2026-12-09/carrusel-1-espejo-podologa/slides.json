@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE",
+      "text": "Si eres **podologa** y vives del boca a boca, sabes lo que es no poder predecir si el proximo mes va a ser bueno o malo"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Un mes llega gente nueva sola,",
+        "**y al otro mes la agenda se queda quieta.**"
+      ],
+      "sub": "Sin que tu hayas cambiado nada en como atiendes."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El boca a boca funciona,",
+        "**hasta que deja de funcionar y no sabes por que.**"
+      ],
+      "sub": "Ahi es donde se siente la falta de control sobre tu propio negocio."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "Una campana no reemplaza el boca a boca, **lo complementa** para que no dependas solo de la suerte",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres dejar de depender solo de la suerte del mes, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu consulta, no vendiendote nada."
+    }
+  ]
+}
