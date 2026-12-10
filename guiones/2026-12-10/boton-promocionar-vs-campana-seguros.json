@@ -1,0 +1,14 @@
+{
+  "formato": "camara",
+  "pilar": "detras_camara",
+  "titulo": "Boton de promocionar vs campana real - agente de seguros",
+  "hook": "Si eres agente de seguros y lo unico que has hecho es apretar el boton de promocionar, esto te interesa.",
+  "desarrollo": [
+    "Promocionar una publicacion le muestra tu post a cualquiera que pase cerca, califique o no.",
+    "Una campana real parte por otro lado: a quien le hablas, en que momento y con que mensaje.",
+    "Por eso antes de crear cualquier campana respondemos cuatro preguntas: que vendes, cuantas cotizaciones necesitas, cuanto puedes invertir y que tendria que pasar para que valga la pena.",
+    "Con esas respuestas armamos algo pensado para tu negocio, no una plantilla generica."
+  ],
+  "cta": "Si quieres ver la diferencia en tu propio caso, escribenos.",
+  "notas_produccion": "Grabar hablado a camara, luz natural, a la altura de los ojos. Mostrar el telefono con la pantalla de promocionar como apoyo visual al mencionarla."
+}

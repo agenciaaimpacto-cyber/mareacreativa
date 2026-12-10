@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA META, NO EL METODO",
+      "text": "Si eres **entrenador personal** independiente, esto no es sobre llenar la agenda con desconocidos"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Es sobre llegar a fin de mes",
+        "**sin la ansiedad de si va a alcanzar.**"
+      ],
+      "sub": "No necesitas un cupo lleno todos los dias. Necesitas los alumnos justos para que las cuentas cierren tranquilas."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Y cuando ya tienes una agenda que se llena sola,",
+        "**puedes elegir con quien trabajas, no aceptar cualquier horario por necesidad.**"
+      ],
+      "sub": "Esa es la diferencia entre sobrevivir el mes y trabajar tranquilo."
+    },
+    {
+      "type": "proof",
+      "tag": "TU NEGOCIO EN BUENAS MANOS",
+      "text": "No necesitas ser un **gimnasio con cadena de sucursales** para tener agenda llena todo el mes",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres esa agenda justa para vivir tranquilo",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

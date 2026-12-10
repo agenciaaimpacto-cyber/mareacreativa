@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE",
+      "text": "Si eres **tecnico en refrigeracion** y trabajas por tu cuenta, sabes lo que es revisar la agenda de manana y verla vacia"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Una semana tienes el telefono sonando todo el dia,",
+        "**y a la otra no suena nada.**"
+      ],
+      "sub": "Sin que tu hayas cambiado nada en como trabajas o en lo que cobras."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es que te falten ganas de trabajar,",
+        "**es que no te estan encontrando cuando te necesitan.**"
+      ],
+      "sub": "Eso no se arregla trabajando mas horas, se arregla apareciendo donde te buscan."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "Una campana no reemplaza las recomendaciones, **las complementa** para que no dependas solo de la suerte",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres dejar de depender solo de la suerte del mes, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}
