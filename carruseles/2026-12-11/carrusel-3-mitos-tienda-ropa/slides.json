@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE",
+      "text": "Si tienes una **tienda de ropa de barrio** y piensas que primero necesitas una web nueva y fotos profesionales antes de hacer publicidad, se entiende por que lo piensas"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Quieres que tu negocio se vea **a la altura** antes de mostrarlo,",
+        "y eso es valido."
+      ],
+      "sub": "El instinto de querer verse profesional no esta mal."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Pero muchos negocios generan resultados **con lo que ya tienen**,",
+        "mientras ordenan el resto en paralelo."
+      ],
+      "sub": "Esperar a tener todo perfecto suele significar esperar para siempre."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No necesitas una reforma completa para empezar, **necesitas empezar** para saber que ajustar",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres partir con lo que ya tienes, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA META REAL",
+      "text": "Si tienes **peluqueria o barberia** propia, no necesitas que te conozca toda la ciudad"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Necesitas que tu **agenda este llena** de lunes a sabado,",
+        "no que tu perfil se vuelva viral."
+      ],
+      "sub": "Son dos metas distintas, y solo una te paga el arriendo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La publicidad no sirve para hacerte famoso,",
+        "**sirve para llenar los horarios que hoy estan vacios.**"
+      ],
+      "sub": "Eso se mide en sillas ocupadas, no en likes."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "El objetivo no es que te conozca mas gente, es que te conozca **la gente correcta, en el momento correcto**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres llenar tu semana con los clientes justos, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ASI TRABAJAMOS",
+      "text": "Si eres **profesor particular** y te preguntas por que una agencia te cobraria por poner anuncios, esto es como pensamos antes de gastar un peso"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Antes de crear cualquier campana",
+        "nos hacemos **4 preguntas.**"
+      ],
+      "sub": "Que vendes, cuantos alumnos necesitas, cuanto puedes invertir y que tendria que pasar para que valga la pena."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No partimos preguntando cuanta plata tienes para gastar,",
+        "**partimos preguntando que necesitas lograr.**"
+      ],
+      "sub": "La plata se ajusta despues, segun la meta."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "Una campana pensada para **tu** negocio no es lo mismo que un boton de promocionar apretado sin estrategia",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres que pensemos tu campana asi, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}
