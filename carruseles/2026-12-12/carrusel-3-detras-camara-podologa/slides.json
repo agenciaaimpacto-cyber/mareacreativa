@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DETRAS DE CAMARA",
+      "text": "Antes de armar cualquier campana, hay algo que casi nadie pregunta primero"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Por ejemplo, con una **podologa** no partimos preguntando",
+        "cuanto quiere gastar en publicidad."
+      ],
+      "sub": "Partimos preguntando a quien le quiere hablar y en que momento."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Si atiende adultos mayores de su barrio,",
+        "**no le sirve de nada llegarle a todo Chile.**"
+      ],
+      "sub": "Le sirve llegarle a la gente correcta, cerca, en el momento que lo necesita."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No es poner un anuncio, **es pensar primero a quien le hablamos y con que mensaje**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres que tu campana parta bien pensada, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ESPEJO",
+      "text": "Si tienes **tecnica en refrigeracion** y este mes partio bien pero las llamadas se fueron apagando, esto es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Un cliente te recomienda a otro, y por un par de semanas",
+        "el telefono **no para**."
+      ],
+      "sub": "Y despues, sin razon clara, vuelve el silencio."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El problema no es tu trabajo, **es que no puedes predecirlo**.",
+        "Dependes de que a alguien se le ocurra recomendarte justo ahora."
+      ],
+      "sub": "Eso no es un plan, es esperar suerte."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "La publicidad no reemplaza el boca a boca, **lo complementa con algo que si puedes controlar**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres que el telefono no dependa de la suerte, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA META REAL",
+      "text": "Si **fabricas o instalas portones**, la meta no es tener mil seguidores"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La meta es tener **suficientes cotizaciones**",
+        "para no quedarte sin pega ningun mes."
+      ],
+      "sub": "Eso se mide en trabajos agendados, no en likes."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No necesitas que te conozca toda la region,",
+        "**necesitas que te encuentre la gente que ya quiere cotizar.**"
+      ],
+      "sub": "Son metas distintas, y solo una te paga el mes."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No todos los negocios necesitan cientos de clientes, **necesitan los suficientes para no parar**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres cotizaciones constantes, no por suerte, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}
