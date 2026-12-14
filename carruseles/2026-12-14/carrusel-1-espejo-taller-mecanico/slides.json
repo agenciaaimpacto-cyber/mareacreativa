@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ESPEJO",
+      "text": "Si tienes un **taller mecanico** y nunca sabes si el mes que viene va a estar lleno o vacio, esto es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Un cliente te recomienda a otro, y por un par",
+        "de semanas **el taller no para.**"
+      ],
+      "sub": "Despues, sin aviso, vuelve la calma... pero no la buena."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es que trabajes mal.",
+        "**Es que no tienes como predecirlo.**"
+      ],
+      "sub": "Dependes de que a alguien se le ocurra recomendarte justo ahora."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "El boca a boca no se reemplaza, **se complementa con algo que si puedes controlar**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres que tu taller no dependa de la suerte, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

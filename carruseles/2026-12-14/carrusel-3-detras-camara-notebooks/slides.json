@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "DETRAS DE CAMARA",
+      "text": "Hay una pregunta que casi todo el que **arregla notebooks** nos hace antes de partir"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Casi siempre es:",
+        "**'y eso es como poner un boost?'**"
+      ],
+      "sub": "La respuesta corta es no, y la diferencia importa."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Promocionar una publicacion le muestra tu post",
+        "**a cualquiera, sin filtro.**"
+      ],
+      "sub": "Una campana real elige a quien le habla, en que momento y con que mensaje."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No es poner un anuncio y cruzar los dedos, **es pensar primero a quien le hablamos**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres entender la diferencia para tu negocio, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

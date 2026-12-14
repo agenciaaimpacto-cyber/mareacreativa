@@ -1,0 +1,15 @@
+{
+  "formato": "voz_en_off",
+  "pilar": "espejo",
+  "titulo": "La agenda de manana vacia - peluqueria",
+  "hook": "Si tienes una peluqueria o barberia propia y a veces revisas la agenda de manana y la ves vacia, esto es para ti.",
+  "desarrollo": [
+    "Un dia la silla no para, al otro dia nadie agenda nada.",
+    "No es que cortes mal, es que no sabes cuando va a volver a estar lleno.",
+    "Dependes de que alguien se acuerde de ti justo esta semana.",
+    "Eso no es un plan, es esperar suerte.",
+    "La publicidad no reemplaza las recomendaciones, las complementa con algo que si puedes controlar."
+  ],
+  "cta": "Si quieres que tu agenda no dependa de la suerte, escribenos.",
+  "notas_produccion": "Voz en off sobre visuales del local, la silla, productos, y un celular mostrando una agenda con horas vacias y luego llena (sin datos reales de clientes). Cortar de plano cada 2-3 segundos."
+}
