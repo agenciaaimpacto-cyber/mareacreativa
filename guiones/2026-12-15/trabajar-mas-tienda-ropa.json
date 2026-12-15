@@ -1,0 +1,14 @@
+{
+  "formato": "voz_en_off",
+  "pilar": "espejo",
+  "titulo": "Trabajar mas no resuelve nada - tienda de ropa de barrio",
+  "hook": "Si tienes una tienda de ropa de barrio y sientes que por mas horas que le metes no cambia nada, esto es para ti.",
+  "desarrollo": [
+    "Abres mas temprano, cierras mas tarde, cambias la vitrina cada semana.",
+    "Y aun asi los mismos dias estan vacios.",
+    "No es un problema de esfuerzo, es un problema de que no te encuentran.",
+    "Mas horas no soluciona eso, pero llegar a la gente correcta si."
+  ],
+  "cta": "Si quieres que te encuentren los clientes correctos, escribenos.",
+  "notas_produccion": "Voz en off sobre visuales de la tienda, la vitrina, ropa colgada, y el local vacio vs con gente (sin datos reales de clientes). Cortar de plano cada 2-3 segundos."
+}

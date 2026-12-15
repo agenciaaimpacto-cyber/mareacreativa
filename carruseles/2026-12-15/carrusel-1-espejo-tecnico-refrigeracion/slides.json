@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ESPEJO",
+      "text": "Si eres **tecnico en refrigeracion** y te ha pasado que un mes revientas de pega y al otro no suena el telefono, esto es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Un cliente te recomienda a otro, y por un par",
+        "de semanas **no das abasto.**"
+      ],
+      "sub": "Despues, de la nada, el telefono se queda en silencio."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es que arregles mal.",
+        "**Es que no tienes como predecir cuando va a sonar.**"
+      ],
+      "sub": "Dependes de que a alguien se le corte el refrigerador justo ahora."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "El boca a boca no se reemplaza, **se complementa con algo que si puedes controlar**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres que tu agenda no dependa de que se corte un refrigerador, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

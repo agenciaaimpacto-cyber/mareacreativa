@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA META",
+      "text": "Si fabricas o instalas **portones**, la meta no es tener mil clientes, es no quedarte sin pega ningun mes"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No necesitas que te conozca",
+        "**toda la ciudad.**"
+      ],
+      "sub": "Necesitas las cotizaciones suficientes para no parar."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Eso puede ser 5 o 6 trabajos nuevos al mes,",
+        "**no mil seguidores en Instagram.**"
+      ],
+      "sub": "La meta es previsibilidad, no fama."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "La publicidad bien hecha no te llena de curiosos, **te acerca a los que si necesitan portones ahora**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres las cotizaciones suficientes para no quedarte sin pega, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

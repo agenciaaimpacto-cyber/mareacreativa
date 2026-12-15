@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "MITO COMUN",
+      "text": "Si eres **veterinario** y sientes que primero necesitas una web nueva antes de hacer publicidad, se entiende por que lo piensas"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Quieres que tu consulta se vea",
+        "**profesional y ordenada.**"
+      ],
+      "sub": "Tiene sentido querer mostrar lo mejor."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Pero muchos negocios **generan resultados**",
+        "con lo que ya tienen, mientras ordenan el resto."
+      ],
+      "sub": "No hay que esperar la version perfecta para partir."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "Lo primero no es la imagen perfecta, **es entender a quien le hablas y que necesita**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres partir con lo que ya tienes, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}
