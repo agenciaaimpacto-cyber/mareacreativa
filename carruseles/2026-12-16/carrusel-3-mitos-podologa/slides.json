@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE EL MITO",
+      "text": "Si eres **podologa** y crees que la publicidad es solo para empresas grandes con mucho presupuesto, se entiende por que lo piensas"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Si lo unico que has visto es publicidad",
+        "de **marcas grandes**, tiene sentido pensarlo."
+      ],
+      "sub": "Pero esas marcas no son el punto de partida."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "El punto de partida siempre es",
+        "**cuantos pacientes necesitas**, no cuanta plata tienen otros."
+      ],
+      "sub": "Dos dias llenos a la semana no es lo mismo que mil pacientes."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No partimos preguntando tu presupuesto, **partimos preguntando cuantos clientes necesitas**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres saber por donde empezar en tu caso, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}

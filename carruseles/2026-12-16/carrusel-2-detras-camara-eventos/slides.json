@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ASI TRABAJAMOS",
+      "text": "Si organizas **eventos o matrimonios** y te preguntas como pensamos una campana, esto es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Antes de crear cualquier campana",
+        "nos hacemos **4 preguntas.**"
+      ],
+      "sub": "No partimos por el diseno ni por el presupuesto."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Que vendes, cuantos clientes necesitas,",
+        "**cuanto puedes invertir** y que tendria que pasar para que valga la pena."
+      ],
+      "sub": "Las respuestas cambian todo lo que viene despues."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No partimos por el presupuesto, **partimos por entender tu negocio**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres que pensemos tu campana asi, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando sobre tu negocio, no vendiendote nada."
+    }
+  ]
+}
