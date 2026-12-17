@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE",
+      "text": "Si tienes tu **peluqueria o barberia** y ya probaste poner plata en Facebook y sientes que no funciono, se entiende por que piensas que la publicidad no es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Perder plata **duele**,",
+        "mas cuando sale de tu propio bolsillo."
+      ],
+      "sub": "Esa frustracion es real, no es exagerada."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Pero **promocionar una publicacion**",
+        "no es lo mismo que una campana real."
+      ],
+      "sub": "Sin objetivo, sin segmentacion y sin seguimiento, es poner plata a ciegas."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "La diferencia esta en **a quien le hablas**, en que momento y con que mensaje, no en cuanta plata pusiste",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Lista para intentarlo **con estrategia de verdad?**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Conversemos primero sobre tu salon."
+    }
+  ]
+}

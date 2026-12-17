@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ASI TRABAJAMOS",
+      "text": "Si **arreglas notebooks** y te preguntas como pensamos una campana antes de gastar un peso, esto es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No partimos eligiendo",
+        "**fotos ni textos.**"
+      ],
+      "sub": "Partimos por entender tu negocio."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Primero vemos **a quien le hablamos**,",
+        "en que momento y con que mensaje."
+      ],
+      "sub": "Recien ahi armamos la campana."
+    },
+    {
+      "type": "proof",
+      "tag": "LAS 4 PREGUNTAS",
+      "text": "Que vendes, cuantos clientes necesitas, cuanto puedes invertir y **que tendria que pasar** para que valga la pena",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres que pensemos tu campana **asi, de verdad?**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos con una conversacion, sin compromiso."
+    }
+  ]
+}
