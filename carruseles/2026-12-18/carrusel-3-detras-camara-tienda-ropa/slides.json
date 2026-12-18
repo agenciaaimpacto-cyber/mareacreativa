@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "ASI TRABAJAMOS",
+      "text": "Antes de armar una sola campana para tu **tienda de ropa**, nos hacemos 4 preguntas"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Que vendes, cuantos clientes",
+        "**necesitas** (no cuantos quieres),"
+      ],
+      "sub": "cuanto puedes invertir, y que tendria que pasar para que valga la pena."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No partimos por el **boton de",
+        "promocionar publicacion.**"
+      ],
+      "sub": "Eso casi todos ya lo probaron solos. Partimos por entender el negocio."
+    },
+    {
+      "type": "proof",
+      "tag": "LA DIFERENCIA",
+      "text": "Una campana real tiene **objetivo, segmentacion y seguimiento** — no es solo subir plata a una publicacion",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres que **pensemos tu campana asi?**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos conversando de tu tienda, no de un paquete generico."
+    }
+  ]
+}

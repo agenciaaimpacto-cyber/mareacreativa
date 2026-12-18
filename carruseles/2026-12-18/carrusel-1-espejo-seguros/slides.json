@@ -1,0 +1,38 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE ENTIENDE",
+      "text": "Si eres **agente de seguros** y te pasas revisando el Instagram de otros agentes para ver si a ellos les esta yendo mejor, esto es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Ves a otro colega publicando",
+        "**todo el dia** y piensas que a el",
+        "le esta yendo mejor que a ti."
+      ],
+      "sub": "Pero que se vea movido en redes no dice nada de cuantas polizas cerro este mes."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Compararte con lo que",
+        "**ves por fuera** es injusto contigo."
+      ],
+      "sub": "Tu no sabes si esa agenda llena es real o solo la foto de un buen dia."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "El problema no es **cuanto publica** el otro, es si a ti te estan encontrando los clientes que necesitas",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Listo para **dejar de compararte y empezar a crecer?**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos por entender tu negocio, no por venderte nada."
+    }
+  ]
+}

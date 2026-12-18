@@ -1,0 +1,35 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA META DE VERDAD",
+      "text": "Si tienes tu **consulta veterinaria** propia, la meta no es atender animales todo el dia, todos los dias"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "La meta es tener la agenda llena",
+        "los dias que **tu decides** trabajar."
+      ],
+      "sub": "No depender de que caiga gente porque si."
+    },
+    {
+      "type": "stat",
+      "number": "4",
+      "unit": "preguntas",
+      "text": "son las que respondemos **antes de armar cualquier campana** para tu consulta"
+    },
+    {
+      "type": "proof",
+      "tag": "COMO LO VEMOS",
+      "text": "No se trata de **llenar cada hueco** del dia, se trata de que tu agenda dependa de ti y no de la suerte",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Quieres una **agenda que tu controles?**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Conversemos primero sobre tu consulta."
+    }
+  ]
+}
