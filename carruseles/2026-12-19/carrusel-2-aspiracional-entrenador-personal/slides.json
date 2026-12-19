@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA META REAL",
+      "text": "Si eres entrenador personal, tu meta no es tener la **agenda llena todo el dia**"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Tu meta es tener",
+        "**los clientes justos**"
+      ],
+      "sub": "para vivir bien de tu trabajo, sin encadenar seis sesiones seguidas solo para que te alcance el mes."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No se trata de entrenar",
+        "**a todo Panguipulli.**"
+      ],
+      "sub": "Se trata de llenar los horarios que de verdad quieres trabajar, con la gente correcta."
+    },
+    {
+      "type": "proof",
+      "tag": "COMO LO PENSAMOS",
+      "text": "No partimos preguntando cuantos seguidores quieres, partimos preguntando **cuantos clientes necesitas** para que esto te funcione",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Conversemos de **cuantos clientes necesitas** tu.",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Sin compromiso, sin letra chica."
+    }
+  ]
+}

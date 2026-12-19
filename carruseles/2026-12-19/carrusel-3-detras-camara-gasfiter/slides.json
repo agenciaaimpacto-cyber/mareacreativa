@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "LA DIFERENCIA REAL",
+      "text": "Si eres gasfiter y ya probaste el boton de **promocionar publicacion**, esto te va a hacer sentido"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Apretar \"promocionar\"",
+        "**no es tener una campana.**"
+      ],
+      "sub": "Es poner un poco de plata sin saber bien a quien le estas hablando ni que estas midiendo."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Una campana real parte",
+        "**antes del boton.**"
+      ],
+      "sub": "Con a quien le hablamos, en que momento y con que mensaje — no despues."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI TRABAJAMOS",
+      "text": "Definimos objetivo, segmentacion y seguimiento **antes de gastar el primer peso**",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Si quieres una campana real y no solo un boton, **hablemos.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Te contamos como trabajamos, sin tecnicismos."
+    }
+  ]
+}

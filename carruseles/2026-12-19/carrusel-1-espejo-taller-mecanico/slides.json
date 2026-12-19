@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE SIENTE ASI",
+      "text": "Si tienes un **taller mecanico** y sientes que trabajar mas horas no esta resolviendo nada, leete esto"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Te quedas hasta tarde",
+        "**revisando autos.**"
+      ],
+      "sub": "Pero el problema no es cuanto trabajas, es que la gente que necesita un mecanico de confianza no te esta encontrando."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "No es falta de esfuerzo,",
+        "**es falta de que te vean.**"
+      ],
+      "sub": "Puedes ser el mejor mecanico del sector y aun asi tener semanas flacas si nadie nuevo sabe que existes."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "El objetivo no es **trabajar mas horas**, es que te encuentren las personas correctas en el momento correcto",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Listo para que te encuentren **los clientes que necesitas?**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos por entender tu taller, no por venderte nada."
+    }
+  ]
+}
