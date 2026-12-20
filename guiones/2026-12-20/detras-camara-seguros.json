@@ -1,0 +1,13 @@
+{
+  "formato": "camara",
+  "pilar": "detras_camara",
+  "titulo": "Lo primero que preguntamos a un agente de seguros",
+  "hook": "Si eres agente de seguros y cada agencia de marketing que te contacta parte hablando de Facebook, esto es distinto.",
+  "desarrollo": [
+    "Antes de crear una sola campana, te preguntamos que vendes de verdad -- no el rubro, los seguros especificos que mas te interesa colocar.",
+    "Despues, cuantos clientes nuevos necesitas al mes para que valga la pena, no cuantos te gustaria tener en un mundo ideal.",
+    "Y por ultimo, cuanto puedes invertir siendo realista con tu cartera hoy."
+  ],
+  "cta": "Si nunca te preguntaron esto antes de venderte una campana, escribenos.",
+  "notas_produccion": "Grabar de pie o sentado en escritorio, luz natural, camara a la altura de los ojos. Decir el hook mirando directo al lente, tono serio y directo -- sin sonreir todavia, el corte de scroll pasa por ahi."
+}

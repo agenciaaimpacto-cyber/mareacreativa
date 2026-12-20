@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LA META", "text": "No se trata de tener **cientos de alumnos**, se trata de vivir bien de hacer clases"},
+    {"type": "text", "lines": ["Si eres profesor particular,", "**no necesitas llenar un colegio.**"], "sub": "Necesitas los alumnos justos para que las clases sean tu sustento, no un ingreso extra que depende de la suerte."},
+    {"type": "text", "lines": ["La meta es simple:", "**clientes constantes, no de a ratos.**"], "sub": "Que no dependa de que un apoderado te recomiende a otro, que puedas contar con eso cada mes."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "Crecer no significa mas alumnos de los que puedes atender bien, significa **los suficientes para tu meta**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Contanos tu meta y **vemos como llegar ahi.**", "button": "Escribenos por WhatsApp ->", "sub": "Conversemos primero sobre tu negocio."}
+  ]
+}

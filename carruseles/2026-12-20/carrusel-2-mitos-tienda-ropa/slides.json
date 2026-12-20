@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "MITO COMUN", "text": "\"La publicidad es para marcas grandes, no para una tienda de barrio como la mia\""},
+    {"type": "text", "lines": ["Tiene sentido pensarlo asi", "**si solo has visto publicidad**"], "sub": "de marcas grandes, con presupuestos que no tienen nada que ver con tu realidad de tienda de barrio."},
+    {"type": "text", "lines": ["Pero el punto de partida", "**nunca es un minimo de plata.**"], "sub": "Es cuantas clientas necesitas a la semana para que valga la pena. Eso cambia todo el plan."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "Una tienda de barrio no necesita competir con una multitienda, necesita que **la encuentren las vecinas correctas**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Cuentanos que vendes y **te decimos si tiene sentido.**", "button": "Escribenos por WhatsApp ->", "sub": "Sin compromiso, sin letra chica."}
+  ]
+}

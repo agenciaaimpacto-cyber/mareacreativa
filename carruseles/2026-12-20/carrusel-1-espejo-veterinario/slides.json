@@ -1,0 +1,37 @@
+{
+  "slides": [
+    {
+      "type": "hook",
+      "tag": "SE SIENTE ASI",
+      "text": "Si tienes una **consulta veterinaria** y te pasas comparando tu perfil con el de otro que se ve mas movido, esto es para ti"
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Entras a mirar su Instagram",
+        "**y se ve lleno de movimiento.**"
+      ],
+      "sub": "Fotos nuevas, comentarios, gente etiquetando. Y tu agenda, calladita, sin que nadie la vea."
+    },
+    {
+      "type": "text",
+      "lines": [
+        "Pero verse movido en redes",
+        "**no es lo mismo que tener agenda llena.**"
+      ],
+      "sub": "A veces el que publica mas no es el que mas pacientes atiende. Es solo el que mas publica."
+    },
+    {
+      "type": "proof",
+      "tag": "ASI LO VEMOS",
+      "text": "No necesitas competir en redes, necesitas que **te encuentren los duenos de mascotas** que ya estan buscando",
+      "source": "Marea Creativa"
+    },
+    {
+      "type": "cta",
+      "text": "Dejemos de comparar y veamos **que necesita tu consulta.**",
+      "button": "Escribenos por WhatsApp ->",
+      "sub": "Partimos por entender tu negocio, no por venderte nada."
+    }
+  ]
+}
