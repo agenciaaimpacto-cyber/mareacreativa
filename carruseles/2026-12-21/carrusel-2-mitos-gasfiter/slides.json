@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "MITO COMUN", "text": "\"Si hago publicidad me van a llegar puros curiosos que no van a contratar nada\""},
+    {"type": "text", "lines": ["Tiene sentido pensarlo asi", "**si alguna vez probaste y paso eso.**"], "sub": "Promocionaste una publicacion, llegaron mensajes de gente que solo preguntaba precio y se perdian."},
+    {"type": "text", "lines": ["El problema no era la publicidad,", "**era a quien le estaba hablando.**"], "sub": "Sin segmentacion ni seguimiento, le llega a cualquiera. Con estrategia, le llega al que de verdad necesita un gasfiter ahora."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No necesitas mas mensajes, necesitas **los mensajes correctos**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Contanos que te paso antes y **vemos la diferencia.**", "button": "Escribenos por WhatsApp ->", "sub": "Sin compromiso, sin letra chica."}
+  ]
+}

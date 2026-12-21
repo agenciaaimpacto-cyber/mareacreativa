@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LA META", "text": "No se trata de **cientos de equipos** en la mesa de trabajo, se trata de vivir bien de arreglarlos"},
+    {"type": "text", "lines": ["Si arreglas notebooks,", "**no necesitas un taller gigante.**"], "sub": "Necesitas los clientes justos para que te alcance, sin depender de que te recomiende el vecino este mes si y el otro no."},
+    {"type": "text", "lines": ["La meta es simple:", "**trabajo constante, no de a rachas.**"], "sub": "Que no dependa de la suerte del boca a boca, sino de que te encuentren cuando a alguien se le echa a perder el equipo."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "Crecer no significa mas pega de la que puedes atender bien, significa **la suficiente para tu meta**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Contanos tu meta y **vemos como llegar ahi.**", "button": "Escribenos por WhatsApp ->", "sub": "Conversemos primero sobre tu negocio."}
+  ]
+}
