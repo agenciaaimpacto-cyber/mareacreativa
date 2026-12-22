@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "MITO COMUN", "text": "\"Necesito arreglar mi imagen -- logo, pagina web, todo -- antes de hacer publicidad\""},
+    {"type": "text", "lines": ["Tiene sentido querer verse profesional,", "**antes de mostrarte a mas gente.**"], "sub": "Nadie quiere invertir en publicidad y despues avergonzarse de como se ve."},
+    {"type": "text", "lines": ["Pero muchos tecnicos en refrigeracion", "**generan resultados con lo que ya tienen.**"], "sub": "Mientras se ordena la imagen en paralelo, el telefono puede estar sonando por trabajo real."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No necesitas estar perfecto para partir, necesitas **estar donde te buscan**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Contanos como esta tu negocio hoy y **vemos que tiene sentido ahora.**", "button": "Escribenos por WhatsApp ->", "sub": "Sin compromiso, sin letra chica."}
+  ]
+}

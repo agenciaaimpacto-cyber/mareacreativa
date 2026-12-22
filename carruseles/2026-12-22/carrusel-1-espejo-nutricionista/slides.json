@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SE SIENTE ASI", "text": "Si eres **nutricionista** y revisas la agenda de la semana sin saber si se va a llenar, esto es para ti"},
+    {"type": "text", "lines": ["Un mes tienes lista de espera.", "**Al otro, dos consultas en toda la semana.**"], "sub": "Y no hay forma de saber de antemano cual de los dos te va a tocar."},
+    {"type": "text", "lines": ["No es que atiendas peor.", "**Es que dependes de que se acuerden de ti.**"], "sub": "La gente que quiere empezar a comer mejor existe todo el año, el problema es que no siempre sabe que estas ahi."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No se trata de llenar la agenda entera, se trata de **que dependa menos de la suerte**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Contanos como esta tu agenda y **vemos que tiene sentido para ti.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender tu negocio, no por venderte nada."}
+  ]
+}

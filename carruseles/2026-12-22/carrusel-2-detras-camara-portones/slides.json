@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "ASI TRABAJAMOS", "text": "Si fabricas o instalas **portones**, la diferencia no esta en el presupuesto, esta en lo que preguntamos primero"},
+    {"type": "text", "lines": ["No partimos preguntando cuanto quieres gastar.", "**Partimos preguntando que vendes exactamente.**"], "sub": "Portones automaticos, rejas, mantencion -- cada uno le habla a un cliente distinto."},
+    {"type": "text", "lines": ["Despues preguntamos cuantas cotizaciones", "**necesitas al mes para no quedarte sin pega.**"], "sub": "No cuantas te gustaria tener en un mundo ideal, sino las que de verdad mueven tu negocio."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "Promocionar una publicacion no es lo mismo que **una campana con objetivo y seguimiento**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Contanos que vendes y **vemos por donde partir.**", "button": "Escribenos por WhatsApp ->", "sub": "Conversemos primero sobre tu negocio."}
+  ]
+}
