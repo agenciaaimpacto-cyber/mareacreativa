@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "MITO COMUN", "text": "Si tienes consulta de **veterinario** y piensas que la publicidad te va a llenar de puros curiosos, leete esto"},
+    {"type": "text", "lines": ["Es una duda valida.", "**Nadie quiere mensajes de gente que solo pregunta precio** y nunca llega."], "sub": "Esa frustracion pasa cuando la campana no esta bien segmentada, no porque la publicidad en si no funcione."},
+    {"type": "text", "lines": ["La diferencia esta en a quien le hablas", "**y con que mensaje.**"], "sub": "No es lo mismo promocionar una publicacion al azar que dirigirte a dueños de mascotas de tu zona, en el momento justo."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "Una campana bien pensada filtra, **no abre la puerta a cualquiera**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Contanos de tu consulta y **vemos que tiene sentido para ti.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender tu negocio, no por venderte nada."}
+  ]
+}

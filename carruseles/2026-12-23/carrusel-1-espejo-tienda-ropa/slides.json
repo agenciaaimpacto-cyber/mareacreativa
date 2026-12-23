@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SE SIENTE ASI", "text": "Si tienes una **tienda de ropa** y te comparas con la competencia que se ve mas movida en redes, esto es para ti"},
+    {"type": "text", "lines": ["Ves sus historias, sus stories con gente probandose cosas.", "**Y tu local esta tranquilo ese dia.**"], "sub": "Pero ver mas movimiento en redes no significa que les este yendo mejor que a ti."},
+    {"type": "text", "lines": ["Puede que esten publicando mucho", "**y vendiendo poco.**"], "sub": "Lo que se ve en Instagram no es lo mismo que lo que entra a la caja."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No se trata de **publicar mas**, se trata de que te encuentre la gente que ya busca lo que vendes", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Contanos como esta tu local y **vemos que tiene sentido para ti.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender tu negocio, no por venderte nada."}
+  ]
+}

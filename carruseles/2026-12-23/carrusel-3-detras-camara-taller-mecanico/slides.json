@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "COMO TRABAJAMOS", "text": "Antes de crear cualquier campana para un **taller mecanico**, nos hacemos 4 preguntas"},
+    {"type": "text", "lines": ["Que vendes.", "**Cuantos clientes necesitas.**"], "sub": "No cuantos quisieras tener en un mundo ideal, sino cuantos te hacen sentido real para el mes."},
+    {"type": "stat", "number": "4", "unit": "preguntas", "text": "definen toda la campana **antes de gastar un peso en publicidad**"},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "Cuanto puedes invertir y **que tendria que pasar** para que la publicidad tenga sentido para ti", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si tienes un taller, **conversemos primero sobre tu negocio.**", "button": "Escribenos por WhatsApp ->", "sub": "No vendemos paquetes genericos."}
+  ]
+}
