@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "TE ENTENDEMOS", "text": "Si eres **entrenador personal** y ya probaste poner plata en Facebook y no funciono, esto es para ti"},
+    {"type": "text", "lines": ["Perder plata duele,", "**mas cuando era para conseguir alumnos.**"], "sub": "Tu frustracion es real y tiene sentido."},
+    {"type": "text", "lines": ["Pero apretar el boton", "**promocionar publicacion** no es lo mismo que una campana"], "sub": "Sin segmentacion ni objetivo claro, esa plata no tenia a donde ir."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "Una campana real define **a quien le hablas, con que mensaje y por cuanto tiempo**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres intentarlo bien hecho esta vez, **conversemos primero.**", "button": "Escribenos por WhatsApp ->", "sub": "Sin prometerte numeros magicos, solo una estrategia real."}
+  ]
+}

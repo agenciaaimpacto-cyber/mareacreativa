@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "ASI TRABAJAMOS", "text": "Si eres **nutricionista** y alguien te dijo que solo hay que promocionar publicaciones, esto te va a servir"},
+    {"type": "text", "lines": ["Promocionar una publicacion", "**le muestra tu post a mas gente, nada mas.**"], "sub": "No elige a quien, no mide resultados, no se ajusta en el camino."},
+    {"type": "text", "lines": ["Una campana real parte", "**de a quien le quieres hablar.**"], "sub": "Gente que busca nutricionista en tu zona, no cualquiera que use Instagram."},
+    {"type": "proof", "tag": "COMO TRABAJAMOS", "text": "Con objetivo, segmentacion y seguimiento, **sabes en que se esta gastando cada peso**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres entender la diferencia para tu consulta, **escribenos.**", "button": "Escribenos por WhatsApp ->", "sub": "Te explicamos sin tecnicismos antes de proponerte nada."}
+  ]
+}

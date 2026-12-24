@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SE SIENTE ASI", "text": "Si tienes **peluqueria o barberia** y el mes partio lleno pero de repente se enfrio sin razon clara, esto es para ti"},
+    {"type": "text", "lines": ["Empezaste la semana con la agenda llena,", "**y de un dia para otro se vacio.**"], "sub": "No cambiaste nada: ni el servicio, ni el precio, ni la atencion."},
+    {"type": "text", "lines": ["No es que la gente dejo de necesitar", "**cortarse el pelo o la barba.**"], "sub": "Es que en esos dias no te encontraron a ti, te encontraron a otro."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No se trata de tener una buena semana, se trata de que te encuentren **todas las semanas**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si esto te paso este mes, **hablemos de tu negocio.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender que necesitas, no por venderte nada."}
+  ]
+}
