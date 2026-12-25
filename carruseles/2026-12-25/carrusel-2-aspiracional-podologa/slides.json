@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LA META REAL", "text": "Si eres **podologa** y crees que para crecer necesitas cientos de pacientes, esto te va a cambiar la perspectiva"},
+    {"type": "text", "lines": ["Crecer no significa", "**llenar la agenda todos los dias.**"], "sub": "Significa tener los pacientes justos para alcanzar tu propia meta."},
+    {"type": "text", "lines": ["Para muchas podologas", "**eso es llenar dos dias de la semana.**"], "sub": "No necesitas una agenda explotada, necesitas una agenda predecible."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "Definimos tu meta antes de armar cualquier campana: **cuantos pacientes necesitas, no cuantos quieres**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Cuentanos cual es tu meta y **vemos como llegar a ella.**", "button": "Escribenos por WhatsApp ->", "sub": "Sin compromiso, sin letra chica."}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "TE ENTENDEMOS", "text": "Si organizas **eventos o matrimonios** y crees que la publicidad es solo para empresas grandes, esto es para ti"},
+    {"type": "text", "lines": ["Tiene sentido pensarlo asi", "**si solo has visto anuncios**"], "sub": "de wedding planners grandes o salones de eventos con presupuestos que no tienen nada que ver con tu realidad."},
+    {"type": "text", "lines": ["Pero el punto de partida", "**nunca es un minimo de plata.**"], "sub": "Es cuantos eventos necesitas cerrar al mes para que tu agenda tenga sentido."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "Partimos siempre por lo mismo: **que vendes, cuantos clientes necesitas, cuanto puedes invertir**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Contanos de tu negocio y **vemos si tiene sentido partir.**", "button": "Escribenos por WhatsApp ->", "sub": "Conversamos primero, sin presionarte a nada."}
+  ]
+}

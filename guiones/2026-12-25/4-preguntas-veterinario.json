@@ -1,0 +1,13 @@
+{
+  "formato": "camara",
+  "pilar": "detras-camara",
+  "titulo": "Las 4 preguntas antes de armar una campana - veterinario",
+  "hook": "Si tienes consulta veterinaria, antes de crear cualquier campana para ti nos hacemos las mismas 4 preguntas.",
+  "desarrollo": [
+    "Que servicios quieres potenciar: consultas generales, vacunas, peluqueria canina, urgencias.",
+    "Cuantas horas de agenda necesitas llenar a la semana para que valga la pena invertir en publicidad.",
+    "Cuanto puedes destinar a esto sin descuadrar la caja del mes."
+  ],
+  "cta": "Si quieres que pensemos esto juntos para tu consulta, escribenos.",
+  "notas_produccion": "Grabar en la consulta o sala de espera, con algun detalle veterinario de fondo (jaula, camilla, afiches). Tono cercano, como explicandole a un colega, sin sonar a pitch de ventas."
+}
