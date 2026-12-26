@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LO ENTENDEMOS", "text": "Si tienes tu **taller mecanico** y crees que primero necesitas un letrero nuevo o una pagina web antes de hacer publicidad, leete esto"},
+    {"type": "text", "lines": ["Tiene sentido querer verte", "**mas profesional antes de mostrarte.**"], "sub": "Nadie quiere promocionarse y que le pregunten por que el taller se ve asi."},
+    {"type": "text", "lines": ["Pero muchos talleres generan resultados", "**con lo que ya tienen hoy.**"], "sub": "Mientras se ordena el resto, en paralelo, sin esperar a que todo este perfecto."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "La campana no espera a que tengas la imagen ideal, **se trabaja con lo que ya tienes**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Cuentanos como esta tu taller hoy y **vemos por donde partir.**", "button": "Escribenos por WhatsApp ->", "sub": "Sin letra chica, sin compromiso."}
+  ]
+}

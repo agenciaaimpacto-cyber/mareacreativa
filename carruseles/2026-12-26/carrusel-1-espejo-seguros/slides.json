@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SE SIENTE ASI", "text": "Si eres **agente de seguros** y vives esperando que alguien te recomiende, esto es para ti"},
+    {"type": "text", "lines": ["Un mes cierras varias polizas,", "**y al otro mes no te llama nadie.**"], "sub": "No cambiaste tu forma de trabajar ni tus precios."},
+    {"type": "text", "lines": ["Vives pendiente del telefono,", "**sin saber cuando va a sonar de nuevo.**"], "sub": "Y asi es imposible proyectar un mes con calma."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No se trata de tener un buen mes, se trata de tener **contactos nuevos llegando todos los meses**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si esto te pasa seguido, **hablemos de tu negocio.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender tu negocio, antes que nada."}
+  ]
+}

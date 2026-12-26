@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LA META REAL", "text": "Si tienes tu **tienda de ropa** de barrio, esto no es sobre vender millones, es sobre algo mas simple"},
+    {"type": "text", "lines": ["No se trata de tener", "**el local mas lleno de la cuadra.**"], "sub": "Se trata de que cada mes te alcance sin estar cruzando los dedos."},
+    {"type": "text", "lines": ["Un fin de mes sin la ansiedad", "**de si va a alcanzar o no.**"], "sub": "Eso es lo que buscamos cuando armamos una campana para tu tienda."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "Definimos tu meta antes de armar cualquier campana: **cuantas ventas necesitas, no cuantas quisieras**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Contanos a que le apuntas este mes y **vemos si la publicidad tiene sentido para ti.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos conversando, sin apuro."}
+  ]
+}
