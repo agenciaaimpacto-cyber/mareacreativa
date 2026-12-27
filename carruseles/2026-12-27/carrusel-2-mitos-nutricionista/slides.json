@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "MITO COMUN", "text": "\"Ya puse plata en Facebook **y no funciono**\" - si eres nutricionista y pensaste esto, no estas sola/o"},
+    {"type": "text", "lines": ["Perder plata en publicidad duele,", "**y es normal que te haya dejado desconfiada/o.**"], "sub": "Tu frustracion es real, no es que hayas hecho algo mal por intentarlo."},
+    {"type": "text", "lines": ["El tema es que apretar el boton **\"promocionar\"**", "**no es lo mismo que una campana real.**"], "sub": "Sin segmentacion ni seguimiento, es casi al azar a quien le llega."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "Una campana real define **a quien le hablas, con que mensaje y como se mide**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres intentarlo bien esta vez, **hablemos de tu consulta.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender tu negocio, antes que nada."}
+  ]
+}

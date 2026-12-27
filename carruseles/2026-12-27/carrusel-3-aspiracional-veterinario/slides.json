@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LA META REAL", "text": "Si tienes tu propia consulta veterinaria, **la meta no es tener cientos de pacientes nuevos**"},
+    {"type": "text", "lines": ["La meta es tener la agenda llena", "**con consultas que tu elegiste.**"], "sub": "No vivir pendiente de si llega una urgencia para completar el mes."},
+    {"type": "text", "lines": ["Poder decir que no a un mal horario", "**porque ya tienes suficiente demanda.**"], "sub": "Eso es lo que cambia un mes dificil por uno tranquilo."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No necesitas mas pacientes que nadie, necesitas **los suficientes para la consulta que quieres tener**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres una agenda asi, **hablemos de tu consulta.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender tu negocio, antes que nada."}
+  ]
+}

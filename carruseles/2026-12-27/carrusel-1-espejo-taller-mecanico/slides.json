@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SE SIENTE ASI", "text": "Si tienes un **taller mecanico** y revisas el Instagram del taller de la otra cuadra para ver si le esta yendo mejor, esto es para ti"},
+    {"type": "text", "lines": ["Ves que suben fotos de autos todo el dia,", "**y tu sientes que el tuyo esta mas tranquilo.**"], "sub": "Pero no sabes si de verdad tiene mas trabajo o solo se ve asi."},
+    {"type": "text", "lines": ["Compararte asi no te dice nada real,", "**solo te deja con mas ansiedad.**"], "sub": "Lo que necesitas no es verte mas movido, es tener clientes llegando seguido."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No se trata de competir en redes, se trata de **tener trabajo entrando todos los meses**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si esto te pasa seguido, **hablemos de tu taller.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender tu negocio, antes que nada."}
+  ]
+}
