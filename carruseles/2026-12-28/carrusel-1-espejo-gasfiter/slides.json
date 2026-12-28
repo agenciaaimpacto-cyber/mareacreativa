@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SE SIENTE ASI", "text": "Si eres **gasfiter** y vives del boca a boca, sabes lo que se siente no saber si el proximo mes va a ser bueno o malo"},
+    {"type": "text", "lines": ["Un mes tienes la agenda llena de trabajos,", "**y al otro mes no suena el telefono.**"], "sub": "No es que hagas mal tu pega, es que no tienes como predecir cuando vas a tener pega."},
+    {"type": "text", "lines": ["Vivir solo del boca a boca significa", "**que tu ingreso depende de la suerte.**"], "sub": "De que alguien se acuerde de ti justo cuando necesita un gasfiter."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No se trata de esperar que te recomienden, se trata de **que te encuentren cuando te necesitan**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si esto te pasa seguido, **hablemos de tu negocio.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender tu negocio, antes que nada."}
+  ]
+}

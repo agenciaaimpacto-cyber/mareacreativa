@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LA META REAL", "text": "Si eres **entrenador personal** y tienes tu propio espacio o sales a domicilio, la meta no es tener cientos de clientes nuevos"},
+    {"type": "text", "lines": ["Es tener **los alumnos suficientes**", "para llenar tus horarios de entrenamiento."], "sub": "Sin depender de que alguien te recomiende justo este mes."},
+    {"type": "text", "lines": ["No se trata de ser el entrenador mas conocido,", "**se trata de tener la agenda que necesitas.**"], "sub": "Para vivir bien de lo tuyo, sin la ansiedad de si va a alcanzar."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No necesitas cientos de clientes, necesitas **los suficientes para alcanzar tu propia meta**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Cuentanos cuantos cupos te gustaria llenar y **vemos si tiene sentido.**", "button": "Escribenos por WhatsApp ->", "sub": "Sin compromiso, sin letra chica."}
+  ]
+}

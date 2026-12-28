@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "MITO COMUN", "text": "\"Necesito tener pagina web y todo perfecto antes de hacer publicidad\" - si arreglas notebooks y pensaste esto, esto es para ti"},
+    {"type": "text", "lines": ["Tiene sentido querer verte profesional", "**antes de mostrarte a mas gente.**"], "sub": "Nadie quiere promocionar algo que siente que todavia no esta listo."},
+    {"type": "text", "lines": ["Pero muchos negocios **consiguen clientes**", "con lo que ya tienen ahora."], "sub": "Mientras se ordena el resto en paralelo, no antes de partir."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No necesitas la imagen perfecta para partir, necesitas **que te encuentren los que ya estan buscando tu servicio**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si esto te tiene frenado, **hablemos antes de seguir esperando.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender tu negocio, antes que nada."}
+  ]
+}
