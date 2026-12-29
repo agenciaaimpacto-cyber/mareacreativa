@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LA META REAL", "text": "Si eres **agente de seguros** independiente, la meta no es tener a todo el mundo como cliente"},
+    {"type": "text", "lines": ["Es tener los asegurados justos", "**para vivir bien de tu cartera.**"], "sub": "Sin pasarte el mes esperando que alguien se acuerde de ti para renovar o cotizar."},
+    {"type": "text", "lines": ["Eso no se logra con mas boca a boca,", "**se logra sabiendo a quien le hablas.**"], "sub": "Y con que mensaje, en que momento."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No necesitas cientos de clientes nuevos, necesitas **los suficientes para alcanzar tu propia meta**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Cuentanos que vendes y **vemos si tiene sentido para ti.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender tu negocio, antes que nada."}
+  ]
+}

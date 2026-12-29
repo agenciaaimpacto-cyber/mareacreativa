@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "DETRAS DE CAMARA", "text": "Casi todos los negocios prueban lo mismo primero: **apretar el boton de \"promocionar publicacion\"**"},
+    {"type": "text", "lines": ["Una podologa nos conto que lo hizo", "**y le llegaron puros mensajes que no calificaban.**"], "sub": "No es que la publicidad no funcione. Es que promocionar una publicacion no es lo mismo que una campana real."},
+    {"type": "text", "lines": ["Una campana real parte con", "**a quien le hablas y en que momento.**"], "sub": "No es subir algo y esperar a ver que pasa."},
+    {"type": "proof", "tag": "ASI TRABAJAMOS", "text": "Definimos objetivo, segmentacion y seguimiento **antes de gastar el primer peso**, no despues", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres que tu plata rinda de verdad, **conversemos.**", "button": "Escribenos por WhatsApp ->", "sub": "Sin compromiso, sin letra chica."}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SE SIENTE ASI", "text": "Si organizas **eventos y matrimonios**, conoces esa sensacion de mirar el perfil de otro organizador y pensar \"a ellos les esta yendo mejor\""},
+    {"type": "text", "lines": ["Ves fotos lindas, harto movimiento,", "**y no sabes si eso significa algo.**"], "sub": "Puede que tengan la agenda llena, o puede que solo sepan mostrar bonito. No hay forma de saberlo mirando desde afuera."},
+    {"type": "text", "lines": ["Mientras tanto tu agenda", "**depende de que te recomienden.**"], "sub": "Y eso no te dice nada de como vas a estar en tres meses mas."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No se trata de competir por quien se ve mas movido, se trata de **que te encuentren las parejas y familias que ya te estan buscando**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si esto te hace sentido, **hablemos de tu negocio.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender que vendes, antes que nada."}
+  ]
+}
