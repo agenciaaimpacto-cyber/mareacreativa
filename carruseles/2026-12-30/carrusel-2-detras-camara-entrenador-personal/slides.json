@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "DETRAS DE CAMARA", "text": "Si eres entrenador personal, no necesitas cientos de clientes nuevos, **necesitas los justos**"},
+    {"type": "text", "lines": ["Mucha gente nos pregunta", "**\"cuantos clientes nuevos me puedes traer?\"**"], "sub": "Pero esa no es la primera pregunta que deberiamos responder."},
+    {"type": "text", "lines": ["La primera pregunta real es", "**cuantos clientes NECESITAS tu.**"], "sub": "Si ya tienes la agenda casi llena, traerte 50 personas nuevas no te sirve, te complica."},
+    {"type": "proof", "tag": "ASI TRABAJAMOS", "text": "Definimos cuantos clientes necesitas **antes de hablar de cuantos puedes conseguir**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres que la campana se arme para tu meta real, **conversemos.**", "button": "Escribenos por WhatsApp ->", "sub": "Sin compromiso, sin letra chica."}
+  ]
+}

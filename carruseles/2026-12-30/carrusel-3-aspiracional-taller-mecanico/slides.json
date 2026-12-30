@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LA META REAL", "text": "Si tienes un taller mecanico, la meta no es llenarte de autos, **es poder elegir**"},
+    {"type": "text", "lines": ["Es tener suficiente demanda", "**para decirle que no a un mal cliente.**"], "sub": "Al que regatea todo, al que no respeta los tiempos, al que siempre deja la pega para despues."},
+    {"type": "text", "lines": ["Eso no se logra teniendo mas trabajo,", "**se logra teniendo trabajo elegido.**"], "sub": "Clientes que valoran lo que haces y vuelven sin que tengas que rogarles."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No se trata de trabajar para cualquiera, se trata de **tener para elegir con quien trabajar**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres llegar a ese punto, **hablemos de tu taller.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender que vendes, antes que nada."}
+  ]
+}

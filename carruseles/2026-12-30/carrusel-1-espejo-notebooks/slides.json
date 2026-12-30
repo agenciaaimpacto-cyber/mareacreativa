@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SE SIENTE ASI", "text": "Si arreglas notebooks o computadores, seguro ya pensaste en hacer publicidad **y no te atreviste** porque \"ya probaste antes y no funciono\""},
+    {"type": "text", "lines": ["Puede que hayas puesto plata una vez", "**en apretar \"promocionar publicacion\".**"], "sub": "Y como no llego nada serio, quedo la idea de que la publicidad no es para tu negocio."},
+    {"type": "text", "lines": ["Pero eso no fue una campana,", "**fue un boton apretado sin estrategia.**"], "sub": "Sin saber a quien le hablabas, ni en que momento, ni con que mensaje."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "El problema no fue invertir en publicidad, fue **invertir sin entender primero tu negocio**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres intentarlo de nuevo pero bien hecho, **hablemos.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender que vendes, antes que nada."}
+  ]
+}
