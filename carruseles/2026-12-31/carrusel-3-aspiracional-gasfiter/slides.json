@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LA META REAL", "text": "Si eres gasfiter independiente, **no necesitas llenarte de pega**, necesitas lo justo para que el mes no te apriete"},
+    {"type": "text", "lines": ["No es sobre trabajar mas,", "**es sobre llegar a fin de mes** sin la duda de si va a alcanzar."], "sub": "Esa es la meta, no un numero gigante de clientes."},
+    {"type": "text", "lines": ["Con los trabajos suficientes y seguidos,", "**puedes planificar** en vez de ir arreglando sobre la marcha."], "sub": "Y eso cambia como se vive el mes completo."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No se trata de tener mas clientes, se trata de tener **los que necesitas para vivir tranquilo**", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres un fin de mes **sin esa ansiedad**, hablemos.", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender que vendes, antes que nada."}
+  ]
+}

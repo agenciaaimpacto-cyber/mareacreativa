@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SE SIENTE ASI", "text": "Si tienes tu propia peluqueria o barberia, conoces esa semana en que **las horas se llenan solas** y a la siguiente no suena el telefono"},
+    {"type": "text", "lines": ["No cambiaste nada.", "**Haces el mismo trabajo de siempre.**"], "sub": "Pero un mes depende 100% del boca a boca y el otro no hay forma de saber por que se enfrio."},
+    {"type": "text", "lines": ["Y como no sabes la causa,", "**tampoco sabes como arreglarlo.**"], "sub": "Solo queda esperar a que vuelvan a recomendarte."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "El problema no es tu trabajo, es que **depender solo del boca a boca** hace imposible predecir el mes que viene", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres dejar de adivinar como va a venir el mes, **hablemos.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender que vendes, antes que nada."}
+  ]
+}

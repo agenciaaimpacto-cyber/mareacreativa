@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "COMO TRABAJAMOS", "text": "Antes de crear una sola campana, le hacemos **4 preguntas** a cualquier negocio que llega, sea tecnico en refrigeracion o lo que sea"},
+    {"type": "text", "lines": ["Que vendes, cuantos clientes necesitas,", "**cuanto puedes invertir** y que tendria que pasar para que valga la pena."], "sub": "En ese orden, no al reves."},
+    {"type": "stat", "number": "4", "unit": "preguntas", "text": "y no una cifra de presupuesto, es lo que **de verdad define una campana**"},
+    {"type": "proof", "tag": "POR QUE ASI", "text": "Un tecnico que arregla aire acondicionado **no necesita toda la comuna de clientes**, necesita los suficientes para no parar en todo el mes", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres que primero entendamos tu negocio, **hablemos.**", "button": "Escribenos por WhatsApp ->", "sub": "Conversemos antes de hablar de publicidad."}
+  ]
+}
