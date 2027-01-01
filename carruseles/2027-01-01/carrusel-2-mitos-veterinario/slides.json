@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "OJO CON ESTO", "text": "Si tienes consulta veterinaria y piensas que **la publicidad es para empresas grandes** con mucho presupuesto, tiene sentido que lo pienses"},
+    {"type": "text", "lines": ["Toda la publicidad que ves", "**es de marcas grandes.**"], "sub": "Es normal pensar que necesitas un presupuesto enorme para empezar."},
+    {"type": "text", "lines": ["Pero el punto de partida", "**nunca es el presupuesto.**"], "sub": "Es cuantos pacientes nuevos necesitas este mes para que tenga sentido."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No partimos preguntando cuanto tienes para gastar, partimos preguntando **cuantos clientes necesitas** para que la publicidad valga la pena", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Listo para armar una campana **del porte de tu negocio, no de una marca grande**?", "button": "Escribenos por WhatsApp ->", "sub": "Conversemos primero sobre tu consulta."}
+  ]
+}

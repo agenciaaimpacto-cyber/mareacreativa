@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LA META REAL", "text": "Si fabricas o instalas portones, la meta no es tener **cientos de cotizaciones**"},
+    {"type": "text", "lines": ["La meta es tener las suficientes", "**para no quedarte sin pega ningun mes.**"], "sub": "Ni un mes a full y al otro parado, sino algo mas parejo."},
+    {"type": "text", "lines": ["Eso no se consigue", "**esperando que el telefono suene solo.**"], "sub": "Se consigue con algo que te traiga cotizaciones de forma mas constante."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "No se trata de llenarte de trabajo, se trata de **tener lo justo para no pasar sustos** mes a mes", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres dejar de depender de la suerte del boca a boca, **hablemos.**", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender cuantas cotizaciones necesitas."}
+  ]
+}

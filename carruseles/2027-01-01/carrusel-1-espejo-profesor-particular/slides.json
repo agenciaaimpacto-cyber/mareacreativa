@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SE SIENTE ASI", "text": "Si haces clases particulares, seguro revisaste el perfil de otro profesor o profesora y pensaste **'a el le esta yendo mejor que a mi'**"},
+    {"type": "text", "lines": ["No sabes si es verdad.", "**Solo sabes que se ve asi.**"], "sub": "Puede tener la misma cantidad de alumnos que tu, o menos, y solo se nota mas en redes."},
+    {"type": "text", "lines": ["Compararte no te dice nada", "**sobre como le esta yendo realmente a tu negocio.**"], "sub": "Solo te deja con mas ansiedad y ninguna respuesta."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "El problema no es que el otro se vea mejor, es que tu **no tienes forma de saber si tus propios alumnos van a alcanzar** para el mes", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres dejar de adivinar y empezar a **conseguir los alumnos que necesitas**, hablemos.", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender que vendes, antes que nada."}
+  ]
+}
