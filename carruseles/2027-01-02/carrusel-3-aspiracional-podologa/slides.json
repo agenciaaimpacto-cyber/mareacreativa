@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "LA META REAL", "text": "Si eres podologa, crecer **no significa tener cientos de pacientes nuevas**"},
+    {"type": "text", "lines": ["Crecer puede significar algo", "**mucho mas simple.**"], "sub": "Llenar dos dias de agenda a la semana, de forma constante, sin depender de la suerte del boca a boca."},
+    {"type": "text", "lines": ["No necesitas que te conozca", "**toda la ciudad.**"], "sub": "Necesitas las pacientes justas para que tu semana tenga sentido."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "La meta no es **llenarte de trabajo**, es tener la demanda suficiente como para dejar de adivinar si la semana va a estar bien o mal", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Cuentanos que necesitas y **vemos si tiene sentido para ti.**", "button": "Escribenos por WhatsApp ->", "sub": "Sin compromiso, sin letra chica."}
+  ]
+}

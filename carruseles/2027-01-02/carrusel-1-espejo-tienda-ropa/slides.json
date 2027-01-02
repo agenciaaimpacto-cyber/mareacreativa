@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "SE SIENTE ASI", "text": "Si tienes una tienda de ropa de barrio, seguro viste el Instagram de otra tienda y pensaste **'a ella le esta yendo mejor que a mi'**"},
+    {"type": "text", "lines": ["No sabes si es verdad.", "**Solo sabes que se ve asi.**"], "sub": "Puede tener las mismas ventas que tu, o menos, y solo se nota mas movida en redes."},
+    {"type": "text", "lines": ["Compararte no te dice nada", "**sobre como le esta yendo de verdad a tu negocio.**"], "sub": "Solo te deja con mas ansiedad y ninguna respuesta real."},
+    {"type": "proof", "tag": "ASI LO VEMOS", "text": "El problema no es que la otra tienda se vea mejor, es que tu **no tienes forma de saber si tus propias ventas van a alcanzar** para el mes", "source": "Marea Creativa"},
+    {"type": "cta", "text": "Si quieres dejar de adivinar y empezar a **conseguir las clientas que necesitas**, hablemos.", "button": "Escribenos por WhatsApp ->", "sub": "Partimos por entender que vendes, antes que nada."}
+  ]
+}

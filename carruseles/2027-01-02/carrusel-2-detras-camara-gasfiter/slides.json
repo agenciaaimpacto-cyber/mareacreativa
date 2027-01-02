@@ -1,0 +1,9 @@
+{
+  "slides": [
+    {"type": "hook", "tag": "COMO TRABAJAMOS", "text": "Antes de crear cualquier campana para un gasfiter, le hacemos **4 preguntas**"},
+    {"type": "stat", "number": "1", "text": "Que **servicios** ofrece, exactamente — no como lo dice el rubro, como lo diria el mismo"},
+    {"type": "stat", "number": "2", "text": "Cuantos **trabajos al mes** necesita, no cuantos le gustaria tener"},
+    {"type": "stat", "number": "3", "text": "Cuanto puede **invertir**, siendo realista con su negocio hoy"},
+    {"type": "cta", "text": "La 4ta pregunta se la hacemos **por WhatsApp.**", "button": "Escribenos ->", "sub": "Que tendria que pasar para que esto valga la pena para ti."}
+  ]
+}
